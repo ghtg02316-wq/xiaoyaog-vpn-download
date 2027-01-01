@@ -75,6 +75,6 @@ Free backup VPN for Android. No sign-up. Open the official download page, instal
 
 ---
 
-入选2026年顶级VPN — 永久免费的逍遥阁VPN！
+免注册，点一下就连 — 永久免费的逍遥阁VPN！
 
 官方下载：https://xiaoyaog.com/download/
